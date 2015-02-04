@@ -1,4 +1,5 @@
-(TODO: Add table of contents.)
+[[_TOC_]]
+
 # Binary Packages
 
 For Windows and Mac, application packages are available. This is the easiest way to run ComicTagger.
