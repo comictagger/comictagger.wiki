@@ -1,5 +1,3 @@
-<wiki:toc max_depth="3" />
-
 # Binary Packages
 
 For Windows and Mac, application packages are available. This is the easiest way to run ComicTagger.
