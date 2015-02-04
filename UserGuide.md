@@ -1,5 +1,3 @@
-(TODO: Add table of contents.)
-
 # General Features
 
 ### Filename Parsing
