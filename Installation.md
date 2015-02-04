@@ -1,4 +1,4 @@
-[[_TOC_]]
+<wiki:toc max_depth="3" />
 
 # Binary Packages
 
