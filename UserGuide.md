@@ -124,7 +124,8 @@ The template string accepts the following variables:
 %maturityrating%
 %storyarc%
 %seriesgroup%
-%scaninfo%```
+%scaninfo%
+```
 
 For example, the template:
 
@@ -279,8 +280,7 @@ On Mac something like this:
 ```
 
 > Since that is a little ungainly, you might want to consider running the following so you can just use "ComicTagger" from your shell prompt:
-> ```sh
-
+```sh
 sudo mkdir -p /usr/local/bin
 sudo ln -s /Applications/ComicTagger.app/Contents/MacOS/ComicTagger  /usr/local/bin
 ```
