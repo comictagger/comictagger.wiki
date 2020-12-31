@@ -16,7 +16,7 @@ The source package is much smaller, and if you only want to run ComicTagger as a
 
 To run ComicTagger from the python source, you may need to install some pre-requisites:
 
-  * Python 2.6 or 2.7
+  * Python 3.6 or 3.7
   * PyQt matching the Python version -- _(Only needed for GUI)_
   * Pillow, a fork of the Python Imaging Library -- _(Only need for automated matching)_
   * Beautiful Soup 4
