@@ -15,8 +15,8 @@ The following are all the details I can find on various open metadata schemes fo
 
 # **ComicRack**
 ## Online Resource for ComicRack Tags
-  * [ComicRack Metadata FAQ Page](http://comicrack.cyolito.com/faqs/7-how-is-ecomic-meta-data-handled)
-  * [CR Tag Schema Download](http://comicrack.cyolito.com/downloads/ComicRack/Support-Files/ComicInfoSchema.zip/)
+  * [ComicRack Metadata FAQ Page](https://web.archive.org/web/20180225143412/http://comicrack.cyolito.com:80/faqs/7-how-is-ecomic-meta-data-handled)
+  * [CR Tag Schema Download](https://gist.github.com/vaemendis/9f3ed374f215532d12bda3e812a130e6) ([previously at comicrack](http://comicrack.cyolito.com/downloads/ComicRack/Support-Files/ComicInfoSchema.zip/))
 
 ## Comic Readers that use CR Tags
   * [ComicRack (Windows/Android/iOS)](http://comicrack.cyolito.com/)
