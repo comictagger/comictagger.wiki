@@ -140,6 +140,13 @@ Accepts the following variables:
 |{teams}|string|
 |{locations}|string|
 |{credits}|list of dict({'role': string, 'person': string, 'primary': boolean})
+|{writer}|string|
+|{penciller}|string|
+|{inker}|string|
+|{colorist}|string|
+|{cover artist}|string|
+|{colorist}|string|
+|{editor}|string|
 |{tags}|list of string
 |{pages}|list of dict({'Image': 'string(int)', 'Type': string})
 
