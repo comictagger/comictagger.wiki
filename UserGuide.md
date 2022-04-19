@@ -96,8 +96,75 @@ In order to read and write RAR and CBR archives, you will need to download tools
 
 ComicTagger uses the command-line tools "rar" and "unrar", which, despite the warnings of the WinRAR GUI, don't seem to expire.  So, no need to pay!
 
-### Rename
+## Rename
 
+### New template format
+The template uses Python format strings, in the simplest use it replaces the field (e.g. {issue}) with the value for that particular comic (e.g. 1) for advanced formatting please reference the [Python 3 documentation](https://docs.python.org/3/library/string.html#format-string-syntax)
+
+Accepts the following variables:
+
+|Tag name|Type|
+|-|-|
+|{is_empty}|boolean|
+|{tag_origin}|string|
+|{series}|string|
+|{issue}|string|
+|{title}|string|
+|{publisher}|string|
+|{month}|integer|
+|{year}|integer|
+|{day}|integer|
+|{issue_count}|integer|
+|{volume}|integer|
+|{genre}|string|
+|{language}|string|
+|{comments}|string|
+|{volume_count}|integer|
+|{critical_rating}|string|
+|{country}|string|
+|{alternate_series}|string|
+|{alternate_number}|string|
+|{alternate_count}|integer|
+|{imprint}|string|
+|{notes}|string|
+|{web_link}|string|
+|{format}|string|
+|{manga}|string|
+|{black_and_white}|boolean|
+|{page_count}|integer|
+|{maturity_rating}|string|
+|{story_arc}|string|
+|{series_group}|string|
+|{scan_info}|string|
+|{characters}|string|
+|{teams}|string|
+|{locations}|string|
+|{credits}|list of dict({'role': string, 'person': string, 'primary': boolean})
+|{tags}|list of string
+|{pages}|list of dict({'Image': 'string(int)', 'Type': string})
+
+CoMet-only items:
+|Tag name|Type|
+|-|-|
+|{price}|float|
+|{is_version_of}|string|
+|{rights}|string|
+|{identifier}|string|
+|{last_mark}|string|
+|{cover_image}|string|
+
+
+Examples:
+
+```
+{series} {issue} ({year})
+Spider-Geddon 1 (2018)
+
+{series} #{issue} - {title}
+Spider-Geddon #1 - New Players; Check In
+```
+
+### Old template format
 Renaming based on tag data is available, and a template can be set via the GUI settings dialog, or directly editing the settings file.
 
 The template string accepts the following variables:
