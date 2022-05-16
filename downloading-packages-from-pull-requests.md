@@ -1,6 +1,6 @@
-If you follow the steps in the [CONTRIBUTING.md](https://github.com/comictagger/comictagger/blob/develop/CONTRIBUTING.md#contributing-code) that would let you run comictagger from source.
+Pull requests have executables built when they are submitted it is just a little annoying to get to and are only stored for 30 days:
 
-However in this case a packed exe is built it is just a little annoying to get to:
+First open the pull request
 
 Click on the `Show all checks` and then click `Details` (it doesn't matter which one)
 <img width="912" alt="Screen Shot 2022-04-30 at 12 17 09 AM" src="https://user-images.githubusercontent.com/7547075/166096122-389ce9c9-a461-414f-80d4-811d5b723b82.png">
