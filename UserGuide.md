@@ -371,50 +371,87 @@ A utility for reading and writing metadata to comic archives.
 
 If no options are given, comictagger.py will run in windowed mode
 
--p, --print                Print out tag info from file.  Specify type
-(via -t) to get only info of that tag type
---raw                  With -p, will print out the raw tag block(s)
-from the file
--d, --delete               Deletes the tag block of specified type (via -t)
--c, --copy=SOURCE          Copy the specified source tag block to destination style
-specified via via -t (potentially lossy operation)
--s, --save                 Save out tags as specified type (via -t)
-Must specify also at least -o, -p, or -m
---nooverwrite          Don't modify tag block if it already exists ( relevent for -s or -c )
--1, --assume-issue-one     Assume issue number is 1 if not found ( relevent for -s )
--n, --dryrun               Don't actually modify file (only relevent for -d, -s, or -r)
--t, --type=TYPE            Specify TYPE as either "CR", "CBL", or "COMET" (as either
-ComicRack, ComicBookLover, or CoMet style tags, respectivly)
--f, --parsefilename        Parse the filename to get some info, specifically
-series name, issue number, volume, and publication
-year
--i, --interactive          Interactively query the user when there are multiple matches for
-an online search
---nosummary            Suppress the default summary after a save operation
--o, --online               Search online and attempt to identify file using
-existing metadata and images in archive. May be used
-in conjuntion with -f and -m
---id=ID                Use the issue ID when searching online.  Overrides all other metadata
--m, --metadata=LIST        Explicity define, as a list, some tags to be used
-e.g. "series=Plastic Man , publisher=Quality Comics"
-"series=Kickers^, Inc., issue=1, year=1986"
-Name-Value pairs are comma separated.  Use a "^" to
-escape an "=" or a ",", as shown in the example above
-Some names that can be used:
-series, issue, issueCount, year, publisher, title
--r, --rename               Rename the file based on specified tag style.
---noabort              Don't abort save operation when online match is of low confidence
--e, --export-to-zip        Export RAR archive to Zip format
---delete-rar           Delete original RAR archive after successful export to Zip
---abort-on-conflict    Don't export to zip if intended new filename exists (Otherwise, creates
-a new unique filename)
--S, --script=FILE          Run an "add-on" python script that uses the comictagger library for custom
-processing.  Script arguments can follow the script name
--R, --recursive            Recursively include files in sub-folders
--v, --verbose              Be noisy when doing what it does
---terse                Don't say much (for print mode)
---version              Display version
--h, --help                 Display this message
+options:
+  -h, --help            show this help message and exit
+  --version             Display version.
+  -p, --print           Print out tag info from file. Specify type
+                        (via -t) to get only info of that tag type.                       
+  -d, --delete          Deletes the tag block of specified type (via -t).
+  -c {CR,CBL,COMET}, --copy {CR,CBL,COMET}
+                        Copy the specified source tag block to
+                        destination style specified via -t
+                        (potentially lossy operation).                        
+  -s, --save            Save out tags as specified type (via -t).
+                        Must specify also at least -o, -f, or -m.                       
+  -r, --rename          Rename the file based on specified tag style.
+  -e, --export-to-zip   Export RAR archive to Zip format.
+  --only-set-cv-key     Only set the Comic Vine API key and quit.                      
+  -1, --assume-issue-one
+                        Assume issue number is 1 if not found (relevant for -s).                     
+  --abort-on-conflict   Don't export to zip if intended new filename
+                        exists (otherwise, creates a new unique filename).                      
+  -a, --auto-imprint    Enables the auto imprint functionality.
+                        e.g. if the publisher is set to 'vertigo' it
+                        will be updated to 'DC Comics' and the imprint
+                        property will be set to 'Vertigo'.                      
+  --config CONFIG_PATH  Config directory defaults to ~/.ComicTagger
+                        on Linux/Mac and %APPDATA% on Windows
+  --cv-api-key CV_API_KEY
+                        Use the given Comic Vine API Key (persisted in settings).
+  --cv-url CV_URL       Use the given Comic Vine URL (persisted in settings).
+  --delete-rar          Delete original RAR archive after successful
+                        export to Zip.
+  -f, --parse-filename, --parsefilename
+                        Parse the filename to get some info,
+                        specifically series name, issue number,
+                        volume, and publication year.
+  --id ISSUE_ID         Use the issue ID when searching online.
+                        Overrides all other metadata.
+  -t {CR,CBL,COMET}, --type {CR,CBL,COMET}
+                        Specify TYPE as either CR, CBL or COMET
+                        (as either ComicRack, ComicBookLover,
+                        or CoMet style tags, respectively).
+                        Use commas for multiple types.
+                        For searching the metadata will use the first listed:
+                        eg '-t cbl,cr' with no CBL tags, CR will be used if they exist
+  -o, --online          Search online and attempt to identify file
+                        using existing metadata and images in archive.
+                        May be used in conjunction with -f and -m.
+  -m METADATA, --metadata METADATA
+                        Explicitly define, as a list, some tags to be used.  e.g.:
+                        "series=Plastic Man, publisher=Quality Comics"
+                        "series=Kickers^, Inc., issue=1, year=1986"
+                        Name-Value pairs are comma separated. Use a
+                        "^" to escape an "=" or a ",", as shown in
+                        the example above.  Some names that can be
+                        used: series, issue, issue_count, year,
+                        publisher, title
+  -i, --interactive     Interactively query the user when there are
+                        multiple matches for an online search.
+  --no-overwrite, --nooverwrite
+                        Don't modify tag block if it already exists (relevant for -s or -c).
+  --noabort             Don't abort save operation when online match
+                        is of low confidence.
+  --nosummary           Suppress the default summary after a save operation.
+  --overwrite           Overwrite all existing metadata.
+                        May be used in conjunction with -o, -f and -m.
+  --raw                 With -p, will print out the raw tag block(s)
+                        from the file.
+  -R, --recursive       Recursively include files in sub-folders.
+  -S SCRIPT, --script SCRIPT
+                        Run an "add-on" python script that uses the
+                        ComicTagger library for custom processing.
+                        Script arguments can follow the script name.
+  --split-words         Splits words before parsing the filename.
+                        e.g. 'judgedredd' to 'judge dredd'
+  --terse               Don't say much (for print mode).
+  -v, --verbose         Be noisy when doing what it does.
+  -w, --wait-on-cv-rate-limit
+                        When encountering a Comic Vine rate limit
+                        error, wait and retry query.
+  -n, --dryrun          Don't actually modify file (only relevant for -d, -s, or -r).
+  --darkmode            Windows only. Force a dark pallet
+  -g, --glob            Windows only. Enable globbing
 ```
 
 Here are some sample usages, that assume running from bash shell on a Mac or other UNIX system.  If using Mac or Windows binary versions, substitute the correct ComicTagger command, as mentioned above.
