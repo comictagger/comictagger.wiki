@@ -49,3 +49,8 @@ While the GCD does not offer an online API, it does offer a MySQL dump of their 
 **ComicTagger support:** Addon (WIP)
 
 While [MangaDex](https://mangadex.org) is primarily a provider of manga, it also has one of the most in depth databases of manga information (down to the chapter level).
+
+# Marvel
+
+**ComicTagger support:** TBC (To Be Coded)
+
