@@ -12,6 +12,14 @@ Though not strictly necessary, if a personal key is not configured, ComicTagger 
 
 [Metron](http://metron.cloud) provides a public interface that ComicTagger can use to acquire tagging information for "comics" down to the issue level (no "manga" and certain other restrictions, notably 2000 AD). To use the database a user name and password is required. One can be created at https://metron.cloud/accounts/signup/ Once created, enter the details into the settings of the GUI or use the --met-username <username> --metron-key <password> on the command-line.
 
+# MangaDex
+
+**ComicTagger support:** Addon (alpha at https://github.com/mizaki/comictagger-mangadex-talker)
+
+While [MangaDex](https://mangadex.org) is primarily a provider of manga, it also has one of the most in depth databases of manga information (down to the chapter level).
+
+**WARNING**: *MangaDex is missing certain chapters from well known series (One Piece etc.)*
+
 # Manga Updates
 
 **ComicTagger support:** Included (soon)
@@ -43,12 +51,6 @@ While the GCD does not offer an online API, it does offer a MySQL dump of their 
 **ComicTagger support:** TBC (To Be Coded)
 
 [AniList](https://anilist.co/) bills itself as "The next-generation anime platform" where you can "Track, share, and discover your favorite anime and manga with AniList."
-
-# MangaDex
-
-**ComicTagger support:** Addon (WIP)
-
-While [MangaDex](https://mangadex.org) is primarily a provider of manga, it also has one of the most in depth databases of manga information (down to the chapter level).
 
 # Marvel
 
