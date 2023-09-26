@@ -12,6 +12,12 @@ Though not strictly necessary, if a personal key is not configured, ComicTagger 
 
 [Metron](http://metron.cloud) provides a public interface that ComicTagger can use to acquire tagging information for "comics" down to the issue level (no "manga" and certain other restrictions, notably 2000 AD). To use the database a user name and password is required. One can be created at https://metron.cloud/accounts/signup/ Once created, enter the details into the settings of the GUI or use the --met-username <username> --metron-key <password> on the command-line.
 
+# Kitsu
+
+**ComicTagger support:** In Progress
+
+[Kitsu](https://kitsu.io) is a content discovery platform that helps anime and manga fans track, share and discover more of what they love.
+
 # MangaDex
 
 **ComicTagger support:** Addon ([alpha](https://github.com/mizaki/comictagger-mangadex-talker))
@@ -19,7 +25,6 @@ Though not strictly necessary, if a personal key is not configured, ComicTagger 
 While [MangaDex](https://mangadex.org) is primarily a provider of manga, it also has one of the most in depth databases of manga information (down to the chapter level).
 
 **WARNING**: *MangaDex is missing certain chapters from well known series (One Piece etc.)*
-
 
 # Grand Comics Database
 
@@ -31,15 +36,9 @@ While the GCD does not offer an online API, it does offer a MySQL dump of their 
 
 # Manga Updates
 
-**ComicTagger support:** Included (soon)
-
-As the name [Manga Updates](http://mangaupdates.com) provides a public interface that ComicTagger can use to acquire tagging information for "manga". It requires no credentials for CT to use. It may be the largest information source for manga. It contains information on "adult" manga and although the cover should be censored, it should not be relied on. There are options to filter out "adult" and "doujin" from CT's results.
-
-# Kitsu
-
 **ComicTagger support:** TBC (To Be Coded)
 
-[Kitsu](https://kitsu.io) is a content discovery platform that helps anime and manga fans track, share and discover more of what they love.
+As the name [Manga Updates](http://mangaupdates.com) provides a public interface that ComicTagger can use to acquire tagging information for "manga". It requires no credentials for CT to use. It may be the largest information source for manga. It contains information on "adult" manga and although the cover should be censored, it should not be relied on. There are options to filter out "adult" and "doujin" from CT's results.
 
 # My Anime List
 
