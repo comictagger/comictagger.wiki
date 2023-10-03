@@ -67,3 +67,7 @@ While the GCD does not offer an online API, it does offer a MySQL dump of their 
 **ComicTagger support:** TBD (Offers a partial API only)
 
 [Anime News Network](https://www.animenewsnetwork.com) was created as a news source that focuses on the medium of Japanese Animation(anime) and Japanese Comics (manga). ANN was founded by [Justin Sevakis](https://www.animenewsnetwork.com/encyclopedia/people.php?id=6794) in July of 1998, and has since lead the online anime news medium with a tradition of strong unbiased coverage of major breaking news. With in-depth coverage, analysis and commentary to provide insight into the world of anime and manga, ANN has been and continues to be the #1 English language source for anime and manga news on the Internet. ANN's goal is to make the latest, most comprehensive Anime news available to new fans and veteran [Otaku](https://www.animenewsnetwork.com/encyclopedia/lexicon.php?id=22) alike.
+
+# Others
+
+If you would like to suggest any other information source, add your request in [Information Sources](https://github.com/comictagger/comictagger/discussions/549)
