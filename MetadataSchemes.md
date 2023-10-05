@@ -24,3 +24,7 @@ The following are all the details I can find on various open metadata schemes fo
 # **CoMet**
 ## Online Resource for CoMet Tags
   * [CoMet Detail and Spec](http://www.denvog.com/comet/)
+
+# **Advanced Comic Book Format**
+## Advanced Comic Book Format (ACBF) specification is a distribution and interchange format for digital comic books.
+  * [Advanced Comic Book Format Wiki](https://acbf.fandom.com/wiki/Advanced_Comic_Book_Format_Wiki)
