@@ -612,104 +612,101 @@ Source metron:
 For more help visit the wiki at: https://github.com/comictagger/comictagger/wiki
 
 ```
-
+## CLI Examples
 Here are some sample usages, that assume running from bash shell on a Mac or other UNIX system.  If using Mac or Windows binary versions, substitute the correct ComicTagger command, as mentioned above.
 
 Print out the tags for a single file
 ```sh
 
-ComicTagger -p Plastic_Man_001_.zip
+comictagger -p Plastic_Man_001_.zip
 ```
 
 Print out the ComicRack tags for all CBZ files in the folder
 ```sh
 
-ComicTagger -p -t cr *.cbz
+comictagger -p -t cr *.cbz
 ```
 
 Delete the ComicBookLover tags for all CBR files in the folder
 ```sh
 
-ComicTagger -d -t cbl *.cbr
+comictagger -d -t cbl *.cbr
 ```
 
 Set the ComicRack tags from online for a single file, using the filename to search
 ```sh
 
-ComicTagger -s -t cr -f  -o Plastic_Man_001_.cbr
+comictagger -s -t cr -f  -o Plastic_Man_001_.cbr
 ```
 
 Search online for for a single file, using the specified tags to search, be verbose, and save to ComicRack tags
 ```sh
 
-ComicTagger -s -t cr -m "series=Plastic Man,issue=1"  -o -v PlasMan001.cbr
+comictagger -s -t cr -m "series=Plastic Man,issue=1"  -o -v PlasMan001.cbr
 ```
 
 Set the ComicBookLover Publisher tag for a list of files
 ```sh
 
-ComicTagger -s -t cbl -m "publisher=Quality Comics"   Plastic\ Man*.*
+comictagger -s -t cbl -m "publisher=Quality Comics"   Plastic\ Man*.*
 ```
 
 As above, but in "dry run" mode, where it just displays what would be saved
 ```sh
 
-ComicTagger -n -s -t cbl -m "publisher=Quality Comics"   Plastic\ Man*.*
+comictagger -n -s -t cbl -m "publisher=Quality Comics"   Plastic\ Man*.*
 ```
 
 Search online for for a list of files, using the filename to search, interactively ask the user at the end (if needed) and save to ComicRack tags
 ```sh
 
-ComicTagger -s -t cr -f  -o -i *.cbr
+comictagger -s -t cr -f  -o -i *.cbr
 ```
 
 As above, but un-sets any year found in the filenames
 ```sh
 
-ComicTagger -s -t cr -f  -o -i  -m "year=" *.cbr
+comictagger -s -t cr -f  -o -i  -m "year=" *.cbr
 ```
 
 Rename a file based on ComicRack tags
 ```sh
 
-ComicTagger -r -t cr PlasticManOne.cbz
+comictagger -r -t cr PlasticManOne.cbz
 ```
 
 Copy the ComicBookLover tags in an archive  to ComicRack tags
 ```sh
 
-ComicTagger -c cbl -t cr PlasticManOne.cbz
+comictagger -c cbl -t cr PlasticManOne.cbz
 ```
 
 Export all CBR files in folder to Zip format
 ```sh
 
-ComicTagger -e *.cbr
+comictagger -e *.cbr
 ```
 
 Recursively tag all comics (without ComicRack tags already) under the current folder
 ```sh
 
-ComicTagger -R -s -f -o -t cr --nooverwrite -i -v /path/to/comics
+comictagger -R -s -f -o -t cr --nooverwrite -i -v /path/to/comics
 ```
 
 Run a custom python script using comictaggerlib:
 ```sh
 
-ComicTagger -S /path/to/script.py
+comictagger -S /path/to/script.py
 ```
-
-
-The following examples make use of the "find" command do do recursive searches:
 
 Recursively tag all comics (without ComicRack tags already) under the current folder
 ```sh
 
-find . -name \*.cb\* |  sed 's/.*/"&"/' |  xargs ComicTagger -s -f -o -t cr --nooverwrite -i
+comictagger -s -f -o -t cr --nooverwrite -i --recursive .
 ```
 
 Recursively copy all ComicRack tags to CBL tags
 ```sh
 
-find . -name \*.cb\* |  sed 's/.*/"&"/' |  xargs ComicTagger -c cr -t cbl
+comictagger -c cr -t cbl --recursive .
 ```
