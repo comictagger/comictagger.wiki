@@ -224,7 +224,7 @@ ComicTagger keeps the program settings (and caches) in a special folder.  On Win
 
 ```bat
 
-C:\Users\usrname\AppData\roaming\ComicTagger
+C:\Users\username\AppData\roaming\ComicTagger
 ```
 
 This might be a little different, depending on your version of Windows
@@ -232,16 +232,14 @@ This might be a little different, depending on your version of Windows
 On Unix systems, (including Mac) something like this:
 ```sh
 
-/Users/username/.config/ComicTagger
-/Users/username/.cache/ComicTagger
+/Users/username/.ComicTagger
 ```
 
 or
 
 ```sh
 
-/home/username/.config/ComicTagger
-/home/username/.cache/ComicTagger
+/home/username/.ComicTagger
 ```
 
 
@@ -251,95 +249,91 @@ If only using CLI mode, you might want to edit things such as RAR program locati
 The setting file itself is a standard "ini" format, and very human-readable.
 
 ```
-{
-  "internal": {
-    "install_id": "128aa27ec709405bb476459940ce62b6",
-    "save_data_style": 1,
-    "load_data_style": 1,
-    "last_opened_folder": "",
-    "window_width": 1359,
-    "window_height": 862,
-    "window_x": 384,
-    "window_y": 33,
-    "form_width": 962,
-    "list_width": 371,
-    "sort_column": -1,
-    "sort_direction": 0
-  },
-  "Issue Identifier": {
-    "series_match_identify_thresh": 91,
-    "border_crop_percent": 10,
-    "publisher_filter": [
-      "Panini Comics",
-      "Abril",
-      "Planeta DeAgostini",
-      "Editorial Televisa",
-      "Dino Comics"
-    ],
-    "series_match_search_thresh": 90,
-    "clear_metadata_on_import": true,
-    "auto_imprint": false,
-    "sort_series_by_year": true,
-    "exact_series_matches_first": true,
-    "always_use_publisher_filter": false,
-    "clear_form_before_populating": false
-  },
-  "Filename Parsing": {
-    "complicated_parser": false,
-    "remove_c2c": false,
-    "remove_fcbd": false,
-    "remove_publisher": false
-  },
-  "Sources": {
-    "source": "comicvine",
-    "remove_html_tables": false
-  },
-  "Comic Book Lover": {
-    "assume_lone_credit_is_primary": true,
-    "copy_characters_to_tags": true,
-    "copy_teams_to_tags": true,
-    "copy_locations_to_tags": true,
-    "copy_storyarcs_to_tags": true,
-    "copy_notes_to_comments": true,
-    "copy_weblink_to_comments": true,
-    "apply_transform_on_import": false,
-    "apply_transform_on_bulk_operation": false
-  },
-  "File Rename": {
-    "template": "{series} #{issue} ({year})",
-    "issue_number_padding": 3,
-    "use_smart_string_cleanup": true,
-    "set_extension_based_on_archive": true,
-    "dir": "",
-    "move_to_dir": false,
-    "strict": false,
-    "replacements": [
-    ]
-  },
-  "Auto-Tag": {
-    "save_on_low_confidence": false,
-    "dont_use_year_when_identifying": false,
-    "assume_1_if_no_issue_num": false,
-    "ignore_leading_numbers_in_filename": false,
-    "remove_archive_after_successful_match": false
-  },
-  "General": {
-    "check_for_new_version": false
-  },
-  "Dialog Flags": {
-    "show_disclaimer": false,
-    "dont_notify_about_this_version": "",
-    "ask_about_usage_stats": true
-  },
-  "Archive": {
-    "rar": "rar"
-  },
-  "Source comicvine": {
-    "comicvine_key": "",
-    "comicvine_url": null,
-    "cv_use_series_start_as_volume": false
-  },
-}
+[settings]
+rar_exe_path = /Users/timmy/Downloads/rar/rar
+check_for_new_version = False
+send_usage_stats = False
+unrar_lib_path = 
+
+[auto]
+install_id = 17cc872250dd4293ae0d9185822c71fa
+last_selected_load_data_style = 1
+last_selected_save_data_style = 1
+last_opened_folder = /Users/timmy/Downloads
+last_main_window_width = 1096
+last_main_window_height = 647
+last_main_window_x = 501
+last_main_window_y = 100
+last_form_side_width = 839
+last_list_side_width = 228
+last_filelist_sorted_column = 0
+last_filelist_sorted_order = 0
+
+[identifier]
+id_length_delta_thresh = 5
+id_publisher_blacklist = Panini Comics, Abril, Planeta DeAgostini, Editorial Televisa, Dino Comics
+id_publisher_filter = Panini Comics, Abril, Planeta DeAgostini, Editorial Televisa, Dino Comics
+id_series_match_search_thresh = 90
+id_series_match_identify_thresh = 91
+
+[dialogflags]
+ask_about_cbi_in_rar = True
+ask_about_usage_stats = True
+hide_rename_message = True
+show_disclaimer = False
+dont_notify_about_this_version = 
+settings_warning = 0
+show_no_unrar_warning = True
+
+[filenameparser]
+parse_scan_info = True
+complicated_parser = False
+remove_c2c = False
+remove_fcbd = False
+remove_publisher = False
+split_words = True
+
+[comicvine]
+sort_series_by_year = True
+exact_series_matches_first = True
+use_series_start_as_volume = False
+clear_form_before_populating_from_cv = True
+remove_html_tables = False
+always_use_publisher_filter = False
+cv_api_key = 63a92cc70ce2d0b371a73c1071cffc8921243d95
+cv_url = 
+
+[cbl_transform]
+assume_lone_credit_is_primary = False
+copy_characters_to_tags = False
+copy_teams_to_tags = False
+copy_locations_to_tags = False
+copy_storyarcs_to_tags = False
+copy_notes_to_comments = False
+copy_weblink_to_comments = False
+apply_cbl_transform_on_cv_import = False
+apply_cbl_transform_on_bulk_operation = False
+
+[rename]
+rename_issue_number_padding = 0
+rename_extension_based_on_archive = True
+rename_template = {series} ({volume}) #{issue} [{title}] [{story_arc}] [{month_name}, {year}] {language}
+rename_new_renamer = True
+rename_strict = True
+rename_use_smart_string_cleanup = True
+rename_dir = 
+rename_move_dir = False
+
+[autotag]
+save_on_low_confidence = False
+dont_use_year_when_identifying = False
+assume_1_if_no_issue_num = True
+ignore_leading_numbers_in_filename = False
+remove_archive_after_successful_match = False
+wait_and_retry_on_rate_limit = False
+auto_imprint = False
+
+
 ```
 
 # GUI User Guide
@@ -411,17 +405,19 @@ If running from python source, just run "comictagger.py"
 
 Run comictagger with "--help" on the commandline to see all available options. Here is an example:
 ```txt
-
-Usage: comictagger.py [OPTION]... [FILE LIST]
+usage: comictagger [-h] [--version] [-p | -d | -c {CR,CBL,COMET} | -s | -r | -e | --only-set-cv-key] [-1] [--abort-on-conflict] [-a] [--config CONFIG_PATH] [--cv-api-key CV_API_KEY] [--cv-url CV_URL] [--delete-rar] [-f]
+                   [--id ISSUE_ID] [-t {CR,CBL,COMET}] [-o] [-m METADATA] [-i] [--no-overwrite] [--noabort] [--nosummary] [--overwrite] [--raw] [-R] [-S SCRIPT] [--split-words] [--terse] [-v] [-w] [-n] [--darkmode] [-g]
+                   [files ...]
 
 A utility for reading and writing metadata to comic archives.
 
-If no options are given, comictagger will run in windowed mode.
+    If no options are given, comictagger will run in windowed mode.
 
-options:
+positional arguments:
+  files
+
+optional arguments:
   -h, --help            show this help message and exit
-
-Commands:
   --version             Display version.
   -p, --print           Print out tag info from file. Specify type
                         (via -t) to get only info of that tag type.
@@ -437,19 +433,26 @@ Commands:
                         
   -r, --rename          Rename the file based on specified tag style.
   -e, --export-to-zip   Export RAR archive to Zip format.
-  --only-save-config    Only save the configuration (eg, Comic Vine API key) and quit.
-  --list-plugins        List the available plugins.
+  --only-set-cv-key     Only set the Comic Vine API key and quit.
                         
-
-Runtime Options:
-  --config CONFIG       Config directory defaults to ~/.Config/ComicTagger
-                        on Linux, ~/Library/Application Support/ComicTagger on Mac and %APPDATA%\ComicTagger on Windows
-  -v, --verbose         Be noisy when doing what it does.
+  -1, --assume-issue-one
+                        Assume issue number is 1 if not found (relevant for -s).
+                        
   --abort-on-conflict   Don't export to zip if intended new filename
                         exists (otherwise, creates a new unique filename).
                         
-  --delete-original     Delete original archive after successful
-                        export to Zip. (only relevant for -e)
+  -a, --auto-imprint    Enables the auto imprint functionality.
+                        e.g. if the publisher is set to 'vertigo' it
+                        will be updated to 'DC Comics' and the imprint
+                        property will be set to 'Vertigo'.
+                        
+  --config CONFIG_PATH  Config directory defaults to ~/.ComicTagger
+                        on Linux/Mac and %APPDATA% on Windows
+  --cv-api-key CV_API_KEY
+                        Use the given Comic Vine API Key (persisted in settings).
+  --cv-url CV_URL       Use the given Comic Vine URL (persisted in settings).
+  --delete-rar          Delete original RAR archive after successful
+                        export to Zip.
   -f, --parse-filename, --parsefilename
                         Parse the filename to get some info,
                         specifically series name, issue number,
@@ -457,6 +460,14 @@ Runtime Options:
                         
   --id ISSUE_ID         Use the issue ID when searching online.
                         Overrides all other metadata.
+                        
+  -t {CR,CBL,COMET}, --type {CR,CBL,COMET}
+                        Specify TYPE as either CR, CBL or COMET
+                        (as either ComicRack, ComicBookLover,
+                        or CoMet style tags, respectively).
+                        Use commas for multiple types.
+                        For searching the metadata will use the first listed:
+                        eg '-t cbl,cr' with no CBL tags, CR will be used if they exist
                         
   -o, --online          Search online and attempt to identify file
                         using existing metadata and images in archive.
@@ -475,142 +486,39 @@ Runtime Options:
   -i, --interactive     Interactively query the user when there are
                         multiple matches for an online search.
                         
-  --abort, --no-abort   Abort save operation when online match
+  --no-overwrite, --nooverwrite
+                        Don't modify tag block if it already exists (relevant for -s or -c).
+  --noabort             Don't abort save operation when online match
                         is of low confidence.
                         
-                         (default: True)
-  --summary, --no-summary
-                        Show the summary after a save operation.
+  --nosummary           Suppress the default summary after a save operation.
                         
-                         (default: True)
+  --overwrite           Overwrite all existing metadata.
+                        May be used in conjunction with -o, -f and -m.
+                        
   --raw                 With -p, will print out the raw tag block(s)
                         from the file.
   -R, --recursive       Recursively include files in sub-folders.
+  -S SCRIPT, --script SCRIPT
+                        Run an "add-on" python script that uses the
+                        ComicTagger library for custom processing.
+                        Script arguments can follow the script name.
+                        
   --split-words         Splits words before parsing the filename.
                         e.g. 'judgedredd' to 'judge dredd'
+                        
+  --terse               Don't say much (for print mode).
+  -v, --verbose         Be noisy when doing what it does.
+  -w, --wait-on-cv-rate-limit
+                        When encountering a Comic Vine rate limit
+                        error, wait and retry query.
                         
   -n, --dryrun          Don't actually modify file (only relevant for -d, -s, or -r).
                         
   --darkmode            Windows only. Force a dark pallet
   -g, --glob            Windows only. Enable globbing
-  --quiet, -q           Don't say much (for print mode).
-  -t {CR,CBL,COMET}, --type {CR,CBL,COMET}
-                        Specify TYPE as either CR, CBL or COMET
-                        (as either ComicRack, ComicBookLover,
-                        or CoMet style tags, respectively).
-                        Use commas for multiple types.
-                        For searching the metadata will use the first listed:
-                        eg '-t cbl,cr' with no CBL tags, CR will be used if they exist
-                        
-  --overwrite, --no-overwrite
-                        Apply metadata to already tagged archives (relevant for -s or -c). (default: True)
-  --no-gui              Do not open the GUI, force the commandline
-  FILES
-
-Issue Identifier:
-  --series-match-identify-thresh SERIES_MATCH_IDENTIFY_THRESH
-  -b BORDER_CROP_PERCENT, --border-crop-percent BORDER_CROP_PERCENT
-                        ComicTagger will automatically add an additional cover that has any black borders cropped. If the difference in height is less than 10% the cover will not be cropped.
-  --publisher-filter PUBLISHER_FILTER [PUBLISHER_FILTER ...]
-                        When enabled, filters the listed publishers from all search results. Ending a publisher with a '-' removes a publisher from this list
-  --series-match-search-thresh SERIES_MATCH_SEARCH_THRESH
-  --clear-metadata, --no-clear-metadata
-                        Clears all existing metadata during import, default is to merges metadata.
-                        May be used in conjunction with -o, -f and -m.
-                        
-                         (default: True)
-  -a, --auto-imprint, --no-auto-imprint
-                        Enables the auto imprint functionality.
-                        e.g. if the publisher is set to 'vertigo' it
-                        will be updated to 'DC Comics' and the imprint
-                        property will be set to 'Vertigo'.
-                        
-                         (default: False)
-  --sort-series-by-year, --no-sort-series-by-year
-                        Sorts series by year (default: True)
-  --exact-series-matches-first, --no-exact-series-matches-first
-                        Puts series that are an exact match at the top of the list (default: True)
-  --always-use-publisher-filter, --no-always-use-publisher-filter
-                        Enables the publisher filter (default: False)
-  --clear-form-before-populating, --no-clear-form-before-populating
-                        Clears all existing metadata when applying metadata from comic source (default: False)
-
-Filename Parsing:
-  --complicated-parser, --no-complicated-parser
-                        Enables the new parser which tries to extract more information from filenames (default: False)
-  --remove-c2c, --no-remove-c2c
-                        Removes c2c from filenames. Requires --complicated-parser (default: False)
-  --remove-fcbd, --no-remove-fcbd
-                        Removes FCBD/free comic book day from filenames. Requires --complicated-parser (default: False)
-  --remove-publisher, --no-remove-publisher
-                        Attempts to remove publisher names from filenames, currently limited to Marvel and DC. Requires --complicated-parser (default: False)
-
-Sources:
-  --source SOURCE       Use a specified source by source ID (use --list-plugins to list all sources)
-  --remove-html-tables, --no-remove-html-tables
-                        Removes html tables instead of converting them to text (default: False)
-
-Comic Book Lover:
-  --assume-lone-credit-is-primary, --no-assume-lone-credit-is-primary
-  --copy-characters-to-tags, --no-copy-characters-to-tags
-  --copy-teams-to-tags, --no-copy-teams-to-tags
-  --copy-locations-to-tags, --no-copy-locations-to-tags
-  --copy-storyarcs-to-tags, --no-copy-storyarcs-to-tags
-  --copy-notes-to-comments, --no-copy-notes-to-comments
-  --copy-weblink-to-comments, --no-copy-weblink-to-comments
-  --apply-transform-on-import, --no-apply-transform-on-import
-  --apply-transform-on-bulk-operation, --no-apply-transform-on-bulk-operation
-
-File Rename:
-  --template TEMPLATE   The teplate to use when renaming
-  --issue-number-padding ISSUE_NUMBER_PADDING
-                        The minimum number of digits to use for the issue number when renaming
-  --use-smart-string-cleanup, --no-use-smart-string-cleanup
-                        Attempts to intelligently cleanup whitespace when renaming (default: True)
-  --auto-extension, --no-auto-extension
-                        Automatically sets the extension based on the archive type e.g. cbr for rar, cbz for zip (default: True)
-  --dir DIR             The directory to move renamed files to
-  --move, --no-move     Enables moving renamed files to a separate directory (default: False)
-  --strict, --no-strict
-                        Ensures that filenames are valid for all OSs (default: False)
-
-Auto-Tag:
-  --save-on-low-confidence, --no-save-on-low-confidence
-                        Automatically save metadata on low-confidence matches (default: False)
-  --dont-use-year-when-identifying, --no-dont-use-year-when-identifying
-                        Ignore the year metadata attribute when identifying a comic (default: False)
-  -1, --assume-issue-one, --no-assume-issue-one
-                        Assume issue number is 1 if not found (relevant for -s).
-                        
-                         (default: False)
-  --ignore-leading-numbers-in-filename, --no-ignore-leading-numbers-in-filename
-                        When searching ignore leading numbers in the filename (default: False)
-
-Archive:
-  --rar RAR             Path to the rar executable
-                        
-Source comicvine:
-  --comicvine-key COMICVINE_KEY
-                        Use the given Comic Vine API Key. (default: 27431e6787042105bd3e47e169a624521f89f3a4)
-  --comicvine-url COMICVINE_URL
-                        Use the given Comic Vine URL. (default: https://comicvine.gamespot.com/api/)
-  --cv-use-series-start-as-volume, --no-cv-use-series-start-as-volume
-                        Use the series start year as the volume number (default: False)
-
-Source metron:
-  --metron-key METRON_KEY
-                        Use the given Metron API password
-  --metron-url METRON_URL
-                        Use the given Metron URL. (default: https://metron.cloud/api/)
-  --met-use-series-start-as-volume, --no-met-use-series-start-as-volume
-                        Use the series start year as the volume number (default: False)
-  --met-use-ongoing, --no-met-use-ongoing
-                        If a series is labelled as "ongoing", use the current issue count (otherwise empty) (default: False)
-  --met-username MET_USERNAME
-                        Username for Metron website
 
 For more help visit the wiki at: https://github.com/comictagger/comictagger/wiki
-
 ```
 ## CLI Examples
 Here are some sample usages, that assume running from bash shell on a Mac or other UNIX system.  If using Mac or Windows binary versions, substitute the correct ComicTagger command, as mentioned above.
