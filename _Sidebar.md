@@ -8,5 +8,6 @@
     * [[General Features|UserGuide#general-geatures]]    
     * [[GUI User Guide|UserGuide#gui-user-guide]]    
     * [[CLI User Guide|UserGuide#cli-user-guide]]
-  * [[Information Sources|Comic-and-Manga-Information-Sources]]
+  * [[Alpha Version]]
+    * [[Information Sources|Comic-and-Manga-Information-Sources]]
   * [[Limitations]]
