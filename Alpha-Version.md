@@ -1,0 +1,1 @@
+Features and options available in the alpha version of ComicTagger.
