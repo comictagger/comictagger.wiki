@@ -18,7 +18,7 @@ Though not strictly necessary, if a personal key is not configured, ComicTagger 
 
 # Kitsu
 
-**ComicTagger support:** In Progress
+**ComicTagger support:** Addon ([alpha](https://github.com/mizaki/kitsu_talker))
 
 Discover and share manga you love on [Kitsu](https://kitsu.io), the largest social anime and manga tracker! Find new and interesting manga, discuss chapters you’ve watched or read, and keep track of your progress and history.
 
@@ -40,9 +40,11 @@ While the GCD does not offer an online API, it does offer a MySQL dump of their 
 
 # Manga Updates
 
-**ComicTagger support:** TBD
+**ComicTagger support:** Addon* ([alpha](https://github.com/mizaki/mangaupdates_talker))
 
 [Manga Updates](http://mangaupdates.com) (also known as [Baka-Updates](http://www.baka-updates.com/) Manga) is a site dedicated to bringing the manga community (and by extension the manhwa, manhua, etc, communities) the latest scanlation and series information. It was founded in July 2004 and is the sister site of Baka-Updates.
+
+\* ONLY SERIES INFORMATION AVAILABLE
 
 # My Anime List
 
