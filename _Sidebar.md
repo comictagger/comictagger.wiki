@@ -10,4 +10,5 @@
     * [[CLI User Guide|UserGuide#cli-user-guide]]
   * [[Alpha Version]]
     * [[Information Sources|Comic-and-Manga-Information-Sources]]
+    * [[Installing Plugins|Installing-plugins]]
   * [[Limitations]]
