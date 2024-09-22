@@ -1,5 +1,5 @@
 # Plugin Installation
-As of ComicTagger version 1.6.0-alpha.23 plugins created "for distribution" can be placed inside of the default plugin location. This can either be in the form of a zip file (`.zip`) or a wheel file (`.whl`).
+As of ComicTagger version [1.6.0-beta.1](https://github.com/comictagger/comictagger/releases/tag/1.6.0-beta.1) plugins created "for distribution" can be placed inside of the default plugin location. This can either be in the form of a zip file (`.zip`) or a wheel file (`.whl`).
 
 ## Default Plugin locations
 These are the "typical" paths where the configuration files and thus the `plugins` directory is expected.
