@@ -40,3 +40,8 @@ The following are all the details I can find on various open metadata schemes fo
 ## EPUB as used by eBooks is used by some comics
   * [EPUB spec](https://www.w3.org/TR/epub-33/#sec-pkg-metadata)
   * No ComicTagger plugin currently
+
+# **MetronInfo**
+## `MetronInfo.xml` is an attempt to create a new schema for digital comic books that fixes some of the deficiencies that exist with the `ComicInfo.xml` schema.
+  * [Github page](https://github.com/Metron-Project/metroninfo)
+  * No ComicTagger plugin currently
