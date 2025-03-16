@@ -474,11 +474,13 @@ optional arguments:
                         May be used in conjunction with -f and -m.
                         
   -m METADATA, --metadata METADATA
-                        Explicitly define some tags to be used in YAML syntax.  Use @file.yaml to read from a file.  e.g.:
-                        "series: Plastic Man, publisher: Quality Comics, year: "
-                        "series: 'Kickers, Inc.', issue: '1', year: 1986"
-                        If you want to erase a tag leave the value blank.
-                        Some names that can be used: series, issue, issue_count, year,
+                        Explicitly define, as a list, some tags to be used.  e.g.:
+                        "series=Plastic Man, publisher=Quality Comics"
+                        "series=Kickers^, Inc., issue=1, year=1986"
+                        Name-Value pairs are comma separated. Use a
+                        "^" to escape an "=" or a ",", as shown in
+                        the example above.  Some names that can be
+                        used: series, issue, issue_count, year,
                         publisher, title
                         
   -i, --interactive     Interactively query the user when there are
@@ -548,19 +550,19 @@ comictagger -s -t cr -f  -o Plastic_Man_001_.cbr
 Search online for for a single file, using the specified tags to search, be verbose, and save to ComicRack tags
 ```sh
 
-comictagger -s -t cr -m "series: 'Plastic Man',issue: '1'"  -o -v PlasMan001.cbr
+comictagger -s -t cr -m "series=Plastic Man,issue=1"  -o -v PlasMan001.cbr
 ```
 
 Set the ComicBookLover Publisher tag for a list of files
 ```sh
 
-comictagger -s -t cbl -m "publisher: 'Quality Comics'"   Plastic\ Man*.*
+comictagger -s -t cbl -m "publisher=Quality Comics"   Plastic\ Man*.*
 ```
 
 As above, but in "dry run" mode, where it just displays what would be saved
 ```sh
 
-comictagger -n -s -t cbl -m "publisher: 'Quality Comics'"   Plastic\ Man*.*
+comictagger -n -s -t cbl -m "publisher=Quality Comics"   Plastic\ Man*.*
 ```
 
 Search online for for a list of files, using the filename to search, interactively ask the user at the end (if needed) and save to ComicRack tags
@@ -572,7 +574,7 @@ comictagger -s -t cr -f  -o -i *.cbr
 As above, but un-sets any year found in the filenames
 ```sh
 
-comictagger -s -t cr -f  -o -i  -m "year: " *.cbr
+comictagger -s -t cr -f  -o -i  -m "year=" *.cbr
 ```
 
 Rename a file based on ComicRack tags
