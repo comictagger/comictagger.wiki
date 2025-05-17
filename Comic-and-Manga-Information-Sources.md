@@ -46,6 +46,14 @@ While the GCD does not offer an online API, it does offer a MySQL dump of their 
 
 \* ONLY SERIES INFORMATION AVAILABLE
 
+# MangaBaka
+
+**ComicTagger support:** Addon* ([alpha](https://github.com/mizaki/mangabaka_talker))
+
+[MangaBaka](http://mangabaka.dev) collates and cleanses the data from multiple sources: AniList, Kitsu, MangaDex, MangaUpdates, MyAnimeList and Anime News Network.
+
+\* ONLY SERIES INFORMATION AVAILABLE (currently)
+
 # My Anime List
 
 **ComicTagger support:** TBD
