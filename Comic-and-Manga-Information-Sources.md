@@ -10,49 +10,61 @@ Though not strictly necessary, if a personal key is not configured, ComicTagger 
 
 # Metron
 
-**ComicTagger support:** Addon/Additional dependency ([alpha](https://github.com/comictagger/metron_talker))
+**ComicTagger support:** Addon
+
+Plugin: [Metron plugin repo](https://github.com/comictagger/metron_talker)
 
 [Metron](http://metron.cloud) provides a public interface that ComicTagger can use to acquire tagging information for "comics" down to the issue level (no "manga" and certain other restrictions, notably 2000 AD). 
 
 **NOTE:** To use the database a user name and password is required. One can be created at https://metron.cloud/accounts/signup/ Once created, enter the details into the settings of the GUI or use the `--met-username <username>` `--metron-key <password>` on the command-line.
 
-# Kitsu
-
-**ComicTagger support:** Addon ([alpha](https://github.com/mizaki/kitsu_talker))
-
-Discover and share manga you love on [Kitsu](https://kitsu.io), the largest social anime and manga tracker! Find new and interesting manga, discuss chapters you’ve watched or read, and keep track of your progress and history.
-
-# MangaDex
-
-**ComicTagger support:** Addon ([alpha](https://github.com/mizaki/mangadex_talker))
-
-While [MangaDex](https://mangadex.org) is primarily a provider of manga, it also has one of the most in depth databases of manga information (down to the chapter level).
-
-**WARNING**: *MangaDex is missing information from chapters of well known series (Naruto, One Piece, etc.)*
-
 # Grand Comics Database
 
-**ComicTagger support:** Addon ([alpha](https://github.com/mizaki/gcd_talker))
+**ComicTagger support:** Addon
+
+Plugin: [GCD plugin repo](https://github.com/mizaki/gcd_talker)
 
 The [Grand Comics Database™](https://www.comics.org) (GCD) is an ongoing international project to build a detailed comic-book database that will be easy to use and understand, and also easy for contributors to add information to it. The official Vision Statement is: "The Grand Comics Database™ Project intends to be the most comprehensive online comics database for comic readers, collectors, scholars and professionals." This fully searchable and sortable database includes information on creator credits, story details, and other information useful to the comic-book reader, fan, collector, and scholar.
 
 While the GCD does not offer an online API, it does offer a MySQL dump of their database to users with an account.
 
-# Manga Updates
-
-**ComicTagger support:** Addon* ([alpha](https://github.com/mizaki/mangaupdates_talker))
-
-[Manga Updates](http://mangaupdates.com) (also known as [Baka-Updates](http://www.baka-updates.com/) Manga) is a site dedicated to bringing the manga community (and by extension the manhwa, manhua, etc, communities) the latest scanlation and series information. It was founded in July 2004 and is the sister site of Baka-Updates.
-
-\* ONLY SERIES INFORMATION AVAILABLE
-
 # MangaBaka
 
-**ComicTagger support:** Addon* ([alpha](https://github.com/mizaki/mangabaka_talker))
+**ComicTagger support:** Addon*
+
+Plugin: [MangaBaka plugin repo](https://github.com/mizaki/mangabaka_talker)
 
 [MangaBaka](http://mangabaka.dev) collates and cleanses the data from multiple sources: AniList, Kitsu, MangaDex, MangaUpdates, MyAnimeList and Anime News Network.
 
 \* ONLY SERIES INFORMATION AVAILABLE (currently)
+
+# Kitsu
+
+**ComicTagger support:** Addon
+
+Plugin: [Kitsu plugin repo](https://github.com/mizaki/kitsu_talker)
+
+Discover and share manga you love on [Kitsu](https://kitsu.io), the largest social anime and manga tracker! Find new and interesting manga, discuss chapters you’ve watched or read, and keep track of your progress and history.
+
+# MangaDex
+
+**ComicTagger support:** Addon
+
+Plugin: [MangaDex plugin repo](https://github.com/mizaki/mangadex_talker)
+
+While [MangaDex](https://mangadex.org) is primarily a provider of manga, it also has one of the most in depth databases of manga information (down to the chapter level).
+
+**WARNING**: *MangaDex is missing information from chapters of well known series (Naruto, One Piece, etc.)*
+
+# Manga Updates
+
+**ComicTagger support:** Addon*
+
+Plugin: [MangaUpdates plugin repo](https://github.com/mizaki/mangaupdates_talker)
+
+[Manga Updates](http://mangaupdates.com) (also known as [Baka-Updates](http://www.baka-updates.com/) Manga) is a site dedicated to bringing the manga community (and by extension the manhwa, manhua, etc, communities) the latest scanlation and series information. It was founded in July 2004 and is the sister site of Baka-Updates.
+
+\* ONLY SERIES INFORMATION AVAILABLE
 
 # My Anime List
 
